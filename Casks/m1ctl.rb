@@ -1,6 +1,6 @@
 cask "m1ctl" do
-  version "1.4.0"
-  sha256 "0d290df85c8830a333dd931c4759ef89816d48a082c8886152f401344f22a8eb"
+  version "1.5.0"
+  sha256 "6265532a5c8c1c9f6ee0cc3eeab44a35089c1d031bf2d9effe37879f74af45d4"
 
   url "https://github.com/Laurent-xscope/apple-m1ctl/releases/download/v#{version}/m1ctl-darwin-arm64.tar.gz"
   name "apple-m1ctl"
